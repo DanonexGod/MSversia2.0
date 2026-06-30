@@ -1,0 +1,202 @@
+/* ==========================================================
+   CTA
+========================================================== */
+
+.cta {
+    position: relative;
+    padding: 120px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            135deg,
+            #0f5fa8 0%,
+            #1976d2 45%,
+            #3b82f6 100%
+        );
+}
+
+.cta::before {
+    content: "";
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    top: -300px;
+    right: -250px;
+    background: radial-gradient(
+        circle,
+        rgba(255,255,255,.18),
+        transparent 70%
+    );
+}
+
+.cta::after {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    left: -250px;
+    bottom: -250px;
+    background: radial-gradient(
+        circle,
+        rgba(255,255,255,.08),
+        transparent 70%
+    );
+}
+
+.cta__wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.cta__content h2{
+
+    color:#ffffff;
+
+    font-size:clamp(2.4rem,4vw,4rem);
+
+    line-height:1.1;
+
+    margin-bottom:24px;
+
+    letter-spacing:-.03em;
+
+}
+
+.cta__content p{
+
+    max-width:650px;
+
+    color:rgba(255,255,255,.82);
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+}
+
+.cta__actions{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.cta__actions .button{
+
+    width:100%;
+
+    justify-content:center;
+
+    min-height:62px;
+
+    font-size:1rem;
+
+}
+
+.cta .button--primary{
+
+    background:#ffffff;
+
+    color:var(--color-primary);
+
+    box-shadow:
+
+        0 20px 45px rgba(0,0,0,.18);
+
+}
+
+.cta .button--primary:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.cta .button--secondary{
+
+    background:rgba(255,255,255,.08);
+
+    color:#ffffff;
+
+    border:1px solid rgba(255,255,255,.22);
+
+    backdrop-filter:blur(14px);
+
+}
+
+.cta .button--secondary:hover{
+
+    background:rgba(255,255,255,.18);
+
+}
+
+@media (max-width:992px){
+
+.cta{
+
+padding:90px 0;
+
+}
+
+.cta__wrapper{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.cta__content p{
+
+margin-inline:auto;
+
+}
+
+.cta__actions{
+
+max-width:420px;
+
+margin:auto;
+
+width:100%;
+
+}
+
+}
+
+@media (max-width:600px){
+
+.cta{
+
+padding:70px 0;
+
+}
+
+.cta__content h2{
+
+font-size:2rem;
+
+}
+
+.cta__content p{
+
+font-size:1rem;
+
+}
+
+}
